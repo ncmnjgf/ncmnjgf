@@ -84,29 +84,6 @@
 
 ---
 
-## 🧠 Language & Code Insights
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ncmnjgf&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</p>
-
----
-
-## 🏆 Achievements & Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ncmnjgf&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ncmnjgf/ncmnjgf/output/github-contribution-grid-snake.svg" />
-</p>
-
----
 
 ## 🚀 Featured Work
 
